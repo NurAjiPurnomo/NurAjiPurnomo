@@ -1,6 +1,6 @@
 <!-- HEADER: NAMA DI PALING ATAS -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,50:0284C7,100:059669&height=220&section=header&text=Nur%20Aji%20Purnomo&fontSize=44&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,50:0284C7,100:059669&height=200&section=header&text=Nur%20Aji%20Purnomo&fontSize=42&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn"/>
 </p>
 
 <!-- TYPING ANIMATION -->
@@ -8,12 +8,10 @@
   <img src="https://readme-typing-svg.herokuapp.com?color=38BDF8&center=true&vCenter=true&width=550&height=40&lines=Flutter+Mobile+Developer;Fullstack+Web+Specialist;AI+%26+Computer+Vision+Enthusiast;UI%2FUX+Interface+Designer;" />
 </p>
 
-<!-- MALE DEVELOPER WORKSPACE ANIMATION (SFW & COOL) -->
-<div align="center">
-  <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="100%" style="max-height: 400px; object-fit: cover; border-radius: 16px;" alt="Male Developer Coding Workspace"/>
-</div>
-
-<br/>
+<!-- COMPACT & FRIENDLY DEVELOPER ANIMATION -->
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUGGAC3P4FmCdK25/giphy.gif" width="360" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);" alt="Developer Workspace Animation"/>
+</p>
 
 <p align="center">
   <a href="https://nurajipurnomo.netlify.app/"><b>🌐 Visit Live Portfolio Website</b></a> •
