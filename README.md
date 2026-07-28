@@ -1,110 +1,146 @@
 <!-- HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7F00FF,100:FF00FF&height=250&section=header&text=Muhammad%20Muqtasid%20Roziq&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,50:0284C7,100:059669&height=220&section=header&text=Nur%20Aji%20Purnomo&fontSize=42&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn"/>
 </p>
 
 <!-- TYPING -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=500&lines=AI+Enthusiast;Fullstack+Web+Developer;Mobile+Developer;" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=38BDF8&center=true&vCenter=true&width=550&height=40&lines=Flutter+Mobile+Developer;Fullstack+Web+Specialist;AI+%26+Computer+Vision+Enthusiast;UI%2FUX+Interface+Designer;" />
+</p>
+
+<p align="center">
+  <a href="https://nurajipurnomo.netlify.app/"><b>🌐 Visit Live Portfolio Website</b></a> •
+  <a href="https://wa.me/6282220190948"><b>💬 Chat WhatsApp</b></a> •
+  <a href="mailto:nurajipurnom.tech@gmail.com"><b>✉️ Send Email</b></a>
 </p>
 
 ---
 
-<!-- TECH STACK -->
-<h2 align="center">⚡ Tech Arsenal</h2>
+## 🚀 About Me
+
+Saya **Nur Aji Purnomo**, mahasiswa **Teknik Informatika** yang berfokus pada pengembangan aplikasi mobile multiplatform berbasis **Flutter & Dart** serta sistem web modern berarsitektur **Laravel**.
+
+* 📱 **Mobile Development**: Spesialisasi pembuatan aplikasi Android & iOS menggunakan **Flutter**, State Management, dan integrasi Firebase/REST API.
+* 🌐 **Web & Backend**: Pembangunan sistem web fullstack, sistem inventaris laboratorium, dashboard manajemen restoran/POS, dan RESTful API service.
+* 🤖 **AI & Computer Vision**: Eksplorasi Python, machine learning, dan deteksi citra visual (Traffic Sign & Object Detection).
+* 🏆 **Prestasi**: **Juara 2 Web Development Competition JKB FEST 2026** (Politeknik Negeri Cilacap).
+
+---
+
+## ⚡ Tech Arsenal
 
 <p align="center">
 
 <a href="https://flutter.dev">
-<img src="https://img.shields.io/badge/Flutter-0D1117?style=for-the-badge&logo=flutter&logoColor=00F7FF"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
 </a>
-
 <a href="https://dart.dev">
-<img src="https://img.shields.io/badge/Dart-0D1117?style=for-the-badge&logo=dart&logoColor=00F7FF"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
 </a>
-
-<a href="https://www.python.org">
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00F7FF"/>
-</a>
-
-<a href="https://flask.palletsprojects.com">
-<img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=00F7FF"/>
-</a>
-
-<a href="https://nodejs.org">
-<img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=00F7FF"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=00F7FF"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=00F7FF"/>
-</a>
-
-<a href="https://getbootstrap.com">
-<img src="https://img.shields.io/badge/Bootstrap-0D1117?style=for-the-badge&logo=bootstrap&logoColor=00F7FF"/>
-</a>
-
-<a href="https://tailwindcss.com">
-<img src="https://img.shields.io/badge/Tailwind-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=00F7FF"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=00F7FF"/>
-</a>
-
 <a href="https://laravel.com">
-<img src="https://img.shields.io/badge/Laravel-0D1117?style=for-the-badge&logo=laravel&logoColor=00F7FF"/>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
 </a>
-
+<a href="https://www.php.net">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+</a>
+<a href="https://firebase.google.com">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+</a>
+<a href="https://www.mysql.com">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</a>
+<a href="https://www.python.org">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</a>
+<a href="https://flask.palletsprojects.com">
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</a>
 <a href="https://git-scm.com">
-<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00F7FF"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </a>
-
-<a href="https://ubuntu.com">
-<img src="https://img.shields.io/badge/Ubuntu-0D1117?style=for-the-badge&logo=ubuntu&logoColor=00F7FF"/>
-</a>
-
 <a href="https://www.postman.com">
-<img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=00F7FF"/>
-</a>
-
-<a href="https://www.selenium.dev">
-<img src="https://img.shields.io/badge/Selenium-0D1117?style=for-the-badge&logo=selenium&logoColor=00F7FF"/>
-</a>
-
-<a href="https://ngrok.com">
-<img src="https://img.shields.io/badge/Ngrok-0D1117?style=for-the-badge&logo=ngrok&logoColor=00F7FF"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 </a>
 
 </p>
 
 ---
 
-<!-- STATS -->
-<h2 align="center">📊 Neural Stats</h2>
+## 📦 Featured Projects
+
+| Project | Description | Tech Stack | Live Demo |
+| :--- | :--- | :--- | :--- |
+| **Wayanusa** | Inovasi Digital Pelestarian Wayang Nusantara (Mobile & Web) | Flutter, Firebase, MySQL | [Demo App](https://arya124-wayanusa-v2.hf.space/) |
+| **Resto & Cafe Mas Bro** | Website E-Commerce POS Kasir & Manajemen Pemesanan Restoran | Laravel, PHP, MySQL | [Visit Site](https://masbrorestocafe.infinityfreeapp.com/?i=1) |
+| **Personal Portfolio** | Website Portofolio Interaktif Executive & Modern Showcase | HTML5, Vanilla CSS, JS | [Visit Portfolio](https://nurajipurnomo.netlify.app/) |
+| **Sistem Peminjaman Alat** | Sistem Informasi Inventaris & Scheduling Alat Laboratorium | Laravel, PHP, MySQL | [GitHub Repo](https://github.com/NurAjiPurnomo) |
+
+---
+
+## 🎖️ Certifications & Achievements
+
+* 🏆 **Juara 2 Web Development Competition JKB FEST 2026** — *HIMATRIS Politeknik Negeri Cilacap*
+* 🎨 **Lomba UI/UX Mobile Design Euformatika-23** — *FASTIKOM UNSIQ*
+* 🏆 **Silogy Expo National UI/UX Competition** — *Fakultas Ilmu Komputer & HIMSIKA*
+* 💻 **Huawei Talent ICT Certifications**:
+  * *Algorithm and Program Design*
+  * *Python Programming Basics*
+  * *HCIE-Big Data-Data Mining*
+  * *AI Basic: Overview of Artificial Intelligence (CRA Training)*
+  * *Cloud Basics: Concepts & Development*
+  * *Cloud Advanced: Architecture & Technologies*
+  * *HCIA-Big Data V3.5 Course*
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MuqtasidRoziq&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=FF00FF"/>
-<!-- </p>
-<p align="center"> -->
-  <img src="https://streak-stats.demolab.com?user=MuqtasidRoziq&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=FF00FF"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=NurAjiPurnomo&show_icons=true&theme=tokyonight&hide_border=false&title_color=38BDF8&icon_color=3B82F6&bg_color=090D16&border_color=1E293B" alt="Nur Aji Purnomo GitHub Stats"/>
 </p>
-
----
-
-<!-- VISITOR -->
-<h2 align="center">👁‍🗨 Visitors</h2>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MuqtasidRoziq&color=00F7FF&style=flat-square"/>
+  <img src="https://streak-stats.demolab.com?user=NurAjiPurnomo&theme=tokyonight&hide_border=false&background=090D16&border=1E293B&ring=38BDF8&fire=10B981&currStreakNum=F8FAFC" alt="GitHub Streak Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=NurAjiPurnomo&color=0EA5E9&style=flat-square" alt="Visitors Count"/>
 </p>
 
 ---
+
+## 📫 Connect With Me
+
+<p align="center">
+
+<a href="https://wa.me/6282220190948">
+  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+</a>
+<a href="mailto:nurajipurnom.tech@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/nur-aji-purnomo-77530a29b">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://www.instagram.com/ndungaji">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+<a href="https://nurajipurnomo.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=00C7B7"/>
+</a>
+
+</p>
 
 <!-- FOOTER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00FF,50:7F00FF,100:00F7FF&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,50:0284C7,100:1D4ED8&height=100&section=footer"/>
 </p>
