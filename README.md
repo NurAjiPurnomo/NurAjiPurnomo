@@ -1,6 +1,12 @@
-<!-- HEADER -->
+<!-- HEADER ANIMATION BANNER -->
+<div align="center">
+  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="100%" style="max-height: 380px; object-fit: cover; border-radius: 16px;" alt="Aesthetic Coding Banner"/>
+</div>
+
+<br/>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,50:0284C7,100:059669&height=220&section=header&text=Nur%20Aji%20Purnomo&fontSize=42&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,50:0284C7,100:059669&height=180&section=header&text=Nur%20Aji%20Purnomo&fontSize=40&fontColor=ffffff&fontAlign=50&fontAlignY=35&animation=fadeIn"/>
 </p>
 
 <!-- TYPING -->
