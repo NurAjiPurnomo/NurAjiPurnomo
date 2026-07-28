@@ -102,18 +102,26 @@ Saya **Nur Aji Purnomo**, mahasiswa **Teknik Informatika** yang berfokus pada pe
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Metrics & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NurAjiPurnomo&show_icons=true&theme=tokyonight&hide_border=false&title_color=38BDF8&icon_color=3B82F6&bg_color=090D16&border_color=1E293B" alt="Nur Aji Purnomo GitHub Stats"/>
+  <a href="https://github.com/NurAjiPurnomo">
+    <img src="https://img.shields.io/github/followers/NurAjiPurnomo?label=Followers&style=for-the-badge&logo=github&color=0EA5E9&logoColor=white"/>
+  </a>
+  <a href="https://github.com/NurAjiPurnomo">
+    <img src="https://img.shields.io/github/stars/NurAjiPurnomo?label=Total%20Stars&style=for-the-badge&logo=github&color=3B82F6&logoColor=white"/>
+  </a>
+  <a href="https://github.com/NurAjiPurnomo">
+    <img src="https://img.shields.io/badge/Public%20Repos-10%2B-10B981?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=NurAjiPurnomo&theme=tokyonight&hide_border=false&background=090D16&border=1E293B&ring=38BDF8&fire=10B981&currStreakNum=F8FAFC" alt="GitHub Streak Stats"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NurAjiPurnomo&theme=react-dark&bg_color=090D16&color=38BDF8&line=3B82F6&point=10B981&area=true&hide_border=true" alt="Nur Aji Purnomo GitHub Contribution Graph" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NurAjiPurnomo&color=0EA5E9&style=flat-square" alt="Visitors Count"/>
+  <img src="https://komarev.com/ghpvc/?username=NurAjiPurnomo&color=0EA5E9&style=flat-square&label=Profile+Views" alt="Visitors Count"/>
 </p>
 
 ---
